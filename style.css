@@ -12,7 +12,6 @@ body {
     display: block;
     padding: .25em 1em;
     
-
 }
 
 main {
@@ -22,9 +21,8 @@ main {
         display: grid;
         justify-content: center; /* Centers horizontally */
         align-items: center;     /* Centers vertically */
-        background-image: url(wood.jpg);
-        
-        
+        background-image: url(images/wood.jpg);
+
 }
 header {
 
@@ -70,7 +68,6 @@ a {
     color: crimson;
 }
 
-
 footer {
 
     font-style: oblique;
@@ -104,7 +101,6 @@ footer {
     
 }
 
-
 .top{
 
     display: flex;
@@ -130,6 +126,7 @@ footer {
     border-radius: 8px;
     transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
+
 .grid-item:hover {
     transform: translateY(-5px);
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
