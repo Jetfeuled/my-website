@@ -4,6 +4,7 @@
     padding: .25em;
     font-family: 'Marmelad', sans-serif; /*the google font imported*/
     /*font-family: Verdana, Arial, Helvetica, sans-serif;*/
+    box-sizing: border-box; /*prevents boss cards or anything else from expanding out of main border*/
 }
 
 body {
