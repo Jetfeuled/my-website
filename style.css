@@ -7,39 +7,30 @@
 }
 
 body {
-
     background-color: #2e2247;
     display: block;
     padding: .25em 1em;
-    
 }
 
 main {
-
         color: white;
         border: black solid;
         display: grid;
-        text-wrap: wrap;
+        flex-wrap: wrap;
         justify-content: center; /* Centers horizontally */
         align-items: center;     /* Centers vertically */
         background-image: url(images/wood.jpg);
-
 }
 header {
-
     flex: auto;
     flex-wrap: wrap;
-
 }
 
 nav {
-
-    /*background-color: orangered;*/
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     /*This is the css that controls the nav stuff*/
-
 }
 
 h1 {
@@ -53,16 +44,14 @@ ol{
 
 ul {
     color: white;
-   
 }
 
 li {
     margin-left: 5em;
-    color: crimson;
+    color: crimson; /*gives red font to links*/
 }
 
 p {
-    
     color: white;
 }
 
@@ -71,7 +60,6 @@ a {
 }
 
 footer {
-
     font-style: oblique;
     font-family: 'Courier New', Courier, monospace;
     display: grid;
@@ -81,7 +69,6 @@ footer {
 }
 
 #menu {
-
     color: white;
     background-color: orangered;
     list-style: none;
@@ -89,33 +76,28 @@ footer {
 }
 
 #main_image {
-
     width: 100%;
     max-width: 400px;
 /*this allows the image to be scaleable*/
 }
 
 .responsive-gif{
-
     max-width: 100%;
     height: auto;
     display: block;
-    
 }
 
 .top{
-
     display: flex;
     justify-content: center; /* Centers horizontally */
     align-items: center;     /* Centers vertically */
-
 }
 
 .grid-container {
     display: grid;
     width: 100%;
-    grid-template-columns: .6fr .6fr .6fr .6fr;
-    grid-template-rows: .6fr .6fr;
+    grid-template-columns: .5fr .5fr .5fr .5fr; /*this makes the boss cards be in a 4 column format*/
+    grid-template-rows: .5fr .5fr;
     grid-gap: 5px;
     padding: 5px;
     justify-content: center;
@@ -165,11 +147,9 @@ footer {
 }
 
 .grid-container img {
-
     width: 100%;
     height: 100%;
     aspect-ratio: 1 / 1;
-
 }
 
 .grid-item table {
